@@ -1,5 +1,14 @@
 # Campground Bot — Project Spec
 
+## Status
+
+**Implementation**: Live in claude-butler at `/home/mini-dev/claude-butler`
+- Monitor module: `src/campground-monitor.js`
+- Butler skill: `skills/campground/`
+- Watch config: `state/campground-watches.json`
+- Setup: `bash scripts/campground-setup.sh`
+- Restart butler to activate: `systemctl --user restart claude-butler`
+
 **Goal**: An automated system that researches, monitors, and books California campgrounds based on your preferences — so you don't have to fight the 6am refresh battle.
 
 ---
